@@ -6,7 +6,7 @@
 
 ### 🔌 The used Arduino Board :
 
-- Arduino UNO R3
+- Arduino UNO
 
 > ![The Arduino Board](./imgs/Arduino-Board.jpg)
 
